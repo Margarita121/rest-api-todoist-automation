@@ -1,0 +1,26 @@
+{
+  "name": "rest-api-todoist-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "author": "Margarita Dzerina",
+  "license": "ISC",
+  "scripts": {
+    "todoist": "mocha 'tests/scenarios/todoist/crud.js' --reporter mocha-multi-reporters --reporterOptions configFile=config.json --timeout 20000",
+    "todoist-negative": "mocha 'tests/scenarios/todoist/negative.js' --reporter mocha-multi-reporters --reporterOptions configFile=config.json --timeout 20000"
+  },
+  "devDependencies": {
+    "chai": "^4.3.7",
+    "mocha": "^10.2.0",
+    "supertest": "^6.3.3"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "ajv": "^8.16.0",
+    "csv-parser": "^3.0.0",
+    "get-nested-value": "^1.0.3",
+    "mocha-multi-reporters": "^1.5.1",
+    "mochawesome": "^6.2.0"
+  },
+  "type": "module"
+}
